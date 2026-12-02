@@ -225,13 +225,13 @@ export default function ContactSection() {
                     <CheckCircle2 className="w-10 h-10 sm:w-12 sm:h-12" />
                   </div>
                   <h4 className="text-xl sm:text-2xl font-bold text-slate-900 font-['Outfit',sans-serif]">
-                    Demo Request Received!
+                    Enquiry Received!
                   </h4>
                   <p className="text-slate-600 text-sm max-w-md mx-auto leading-relaxed">
-                    Thank you, <strong className="text-slate-900 font-semibold">{formData.fullName || 'Valued Educator'}</strong>. We have assigned a campus technical specialist for <strong className="text-slate-900 font-semibold">{formData.collegeName || 'your institute'}</strong>.
+                    Thank you, <strong className="text-slate-900 font-semibold">{formData.fullName || 'Valued Educator'}</strong>. We have assigned a campus specialist from DigiCampus Pro for <strong className="text-slate-900 font-semibold">{formData.collegeName || 'your institute'}</strong>.
                   </p>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 max-w-md mx-auto text-xs text-slate-600">
-                    Our team will contact you at <strong className="text-[#008744] font-semibold">{formData.phone || formData.email}</strong> within 2 business hours with demo credentials.
+                    Our team will contact you at <strong className="text-[#008744] font-semibold">{formData.phone || formData.email}</strong> within 2 business hours regarding your enquiry.
                   </div>
                   <div className="pt-4">
                     <button
@@ -239,7 +239,7 @@ export default function ContactSection() {
                       onClick={handleReset}
                       className="px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-[#FFA000] via-[#FF8000] to-[#FF6000] hover:from-[#FFB020] hover:to-[#E65C00] transition-all shadow-md cursor-pointer"
                     >
-                      Submit Another Request
+                      Submit Another Enquiry
                     </button>
                   </div>
                 </div>
