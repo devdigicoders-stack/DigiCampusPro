@@ -7,20 +7,21 @@ import {
   CheckCircle2,
   AlertCircle
 } from 'lucide-react'
+import BrandName from '../components/ui/BrandName'
 
 export default function PrivacyPolicy() {
   const sections = [
     {
       id: 'scope',
       title: '1. Institutional Scope & Overview',
-      content: `This Privacy Policy governs the collection, processing, storage, and protection of data within the DigiCampusPro College Enterprise Resource Planning (ERP) platform. DigiCampusPro is developed and operated by Digicoders Technologies ("Company", "We", "Us"). 
+      content: `This Privacy Policy governs the collection, processing, storage, and protection of data within the DigiCampus Pro by DigiCoders College Enterprise Resource Planning (ERP) platform. DigiCampus Pro by DigiCoders is developed and operated by Digicoders Technologies ("Company", "We", "Us"). 
 
 This policy applies to all partner colleges, polytechnics, autonomous institutions, universities, and educational societies ("Institutions"), as well as their authorized users including institutional administrators, faculty members, non-teaching staff, students, and parents/guardians.`
     },
     {
       id: 'collection',
       title: '2. Information We Collect',
-      content: `To ensure seamless educational administration, the DigiCampusPro platform processes data provided directly by the Institution or generated through portal usage:
+      content: `To ensure seamless educational administration, the DigiCampus Pro by DigiCoders platform processes data provided directly by the Institution or generated through portal usage:
 
 • Student Information: Student full name, roll number, enrollment ID, course/branch, academic history, parent/guardian contact details, date of birth, biometric/RFID attendance logs, exam scores, and fee transaction identifiers.
 • Faculty & Staff Information: Employee designation, departmental affiliation, official contact details, payroll processing metrics, attendance logs, and syllabus allocation details.
@@ -42,7 +43,7 @@ We do NOT use institutional or student data for targeted advertising, behavioura
     {
       id: 'ownership',
       title: '4. Institutional Data Ownership & Sovereignty',
-      content: `The Institution retains 100% legal ownership, copyright, and control over all student, staff, and institutional records uploaded or generated within DigiCampusPro. 
+      content: `The Institution retains 100% legal ownership, copyright, and control over all student, staff, and institutional records uploaded or generated within DigiCampus Pro by DigiCoders. 
 
 Digicoders Technologies acts solely as a Data Processor on behalf of the Institution. We will never sell, rent, monetize, or trade campus data to any third-party marketing agencies, advertisers, or unauthorized entities under any circumstances.`
     },
@@ -59,9 +60,9 @@ Digicoders Technologies acts solely as a Data Processor on behalf of the Institu
     {
       id: 'integrations',
       title: '6. Third-Party Integrations & Payment Gateways',
-      content: `DigiCampusPro seamlessly integrates with third-party utilities essential for college operations:
+      content: `DigiCampus Pro by DigiCoders seamlessly integrates with third-party utilities essential for college operations:
 
-• Payment Gateways (e.g. Razorpay, Easebuzz, UPI): Financial details (card numbers, net banking credentials, UPI pins) are processed directly by RBI-licensed payment aggregators. DigiCampusPro never stores student or parent payment credentials on our servers.
+• Payment Gateways (e.g. Razorpay, Easebuzz, UPI): Financial details (card numbers, net banking credentials, UPI pins) are processed directly by RBI-licensed payment aggregators. DigiCampus Pro by DigiCoders never stores student or parent payment credentials on our servers.
 • Telecom & Messaging Providers: Official SMS and WhatsApp gateways are used solely to deliver one-way campus broadcasts and OTP verifications initiated by the Institution.
 • Biometric Hardware: Hardware attendance readers integrate via secure API endpoints utilizing encrypted authentication tokens.`
     },
@@ -70,7 +71,7 @@ Digicoders Technologies acts solely as a Data Processor on behalf of the Institu
       title: '7. Data Retention & Exit Portability',
       content: `Campus data is retained for the active duration of the Institution's subscription agreement. 
 
-Upon written request or termination of the service agreement, DigiCampusPro guarantees a seamless exit process:
+Upon written request or termination of the service agreement, DigiCampus Pro by DigiCoders guarantees a seamless exit process:
 1. Complete database export provided to the Institution in standard structured formats (SQL dump and organized Excel/CSV spreadsheets).
 2. Irreversible permanent purging of the Institution's data from active servers within 60 days following handover, in adherence to standard data sanitization protocols.`
     },
@@ -112,8 +113,9 @@ Upon written request or termination of the service agreement, DigiCampusPro guar
             <span>INSTITUTIONAL COMPLIANCE & DATA GOVERNANCE</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight font-['Outfit',sans-serif] mb-4">
-            DigiCampusPro <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFA000] via-[#FFB347] to-[#FF7A00]">Privacy Policy</span>
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight font-['Outfit',sans-serif] mb-4 flex items-center justify-center flex-wrap gap-3">
+            <BrandName variant="dark" size="lg" />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFA000] via-[#FFB347] to-[#FF7A00]">Privacy Policy</span>
           </h1>
 
           <p className="text-emerald-100/80 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed font-normal">
@@ -143,7 +145,7 @@ Upon written request or termination of the service agreement, DigiCampusPro guar
           <div className="p-4 sm:p-5 rounded-2xl bg-emerald-50/80 border border-emerald-100 flex items-start gap-3.5 text-xs sm:text-sm text-emerald-950 leading-relaxed font-normal">
             <AlertCircle className="w-5 h-5 text-[#008744] shrink-0 mt-0.5" />
             <div>
-              <strong className="font-semibold text-emerald-950">Executive Privacy Commitment:</strong> DigiCampusPro processes institutional data strictly on behalf of the partnering College or University. We never monetize, sell, or disclose student records, grades, or faculty information to advertisers or external commercial vendors.
+              <strong className="font-semibold text-emerald-950">Executive Privacy Commitment:</strong> <BrandName variant="light" size="sm" className="mx-1 align-middle" /> processes institutional data strictly on behalf of the partnering College or University. We never monetize, sell, or disclose student records, grades, or faculty information to advertisers or external commercial vendors.
             </div>
           </div>
 

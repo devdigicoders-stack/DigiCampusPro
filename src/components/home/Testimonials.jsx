@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { ChevronLeft, ChevronRight, Star } from 'lucide-react'
+import BrandName from '../ui/BrandName'
 
 export default function Testimonials() {
   const testimonials = [
     {
       id: 1,
-      quote: "DigyCampusPro has completely transformed the way we manage our institute. It's simple, powerful and reliable.",
+      quote: "DigiCampus Pro by DigiCoders has completely transformed the way we manage our institute. It's simple, powerful and reliable.",
       author: "Dr. Rajesh Kumar",
       role: "Principal, Government Polytechnic",
       avatar: "/testimonials/rajesh.jpg",
@@ -48,9 +49,12 @@ export default function Testimonials() {
         </div>
 
         {/* Section Main Heading */}
-        <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#04140D] tracking-tight font-['Outfit',sans-serif] mb-12 sm:mb-16">
+        <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#04140D] tracking-tight font-['Outfit',sans-serif] mb-3">
           Trusted by Educational Institutes Nationwide
         </h2>
+        <p className="text-sm sm:text-base text-slate-600 mb-12 sm:mb-16">
+          See how campuses grow faster with <BrandName variant="light" size="sm" className="mx-1 align-middle" />.
+        </p>
 
         {/* Carousel / Cards Wrapper with Side Arrows */}
         <div className="relative flex items-center justify-between gap-4">

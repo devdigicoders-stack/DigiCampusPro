@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react'
+import BrandName from '../ui/BrandName'
 
 export default function HowItWorks() {
   const steps = [
@@ -63,6 +64,9 @@ export default function HowItWorks() {
           <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#04140D] tracking-tight font-['Outfit',sans-serif]">
             Get Started in 3 Simple Steps
           </h2>
+          <p className="text-sm sm:text-base text-slate-600 mt-2.5">
+            Go live with <BrandName variant="light" size="sm" className="mx-1 align-middle" /> in days, not months.
+          </p>
         </div>
 
         {/* Content Row: 3 Steps + Seamless Floating Cap */}

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, Shield, GraduationCap, Users, HeartHandshake, BarChart3 } from 'lucide-react'
+import BrandName from '../ui/BrandName'
 
 export default function WhoCanUse() {
   const roles = [
@@ -54,9 +55,12 @@ export default function WhoCanUse() {
         </div>
 
         {/* Section Heading */}
-        <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#04140D] tracking-tight mb-12 font-['Outfit',sans-serif]">
+        <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#04140D] tracking-tight mb-3 font-['Outfit',sans-serif]">
           Designed for Everyone in the Education Ecosystem
         </h2>
+        <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto mb-12">
+          Dedicated role-based portals powered by <BrandName variant="light" size="sm" className="mx-1 align-middle" />.
+        </p>
 
         {/* 5 Cards Row */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6">

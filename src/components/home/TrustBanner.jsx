@@ -1,3 +1,5 @@
+import BrandName from '../ui/BrandName'
+
 export default function TrustBanner() {
   const features = [
     {
@@ -93,6 +95,12 @@ export default function TrustBanner() {
 
       {/* Main Glassmorphic Pill Banner */}
       <div className="relative max-w-6xl mx-auto rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-8 bg-gradient-to-r from-[#041910]/95 via-[#062417]/90 to-[#041910]/95 border border-emerald-500/30 shadow-[0_0_35px_rgba(0,135,68,0.2)] backdrop-blur-xl">
+        <div className="flex items-center justify-center gap-2 pb-4 mb-5 border-b border-emerald-500/20 text-center flex-wrap">
+          <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-emerald-300/80">
+            Trusted Campus Infrastructure by
+          </span>
+          <BrandName variant="dark" size="sm" />
+        </div>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 items-center">
           {features.map((item) => (
             <div

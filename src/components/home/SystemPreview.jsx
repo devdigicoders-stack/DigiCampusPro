@@ -18,6 +18,7 @@ import {
   CheckCircle2,
   Plus
 } from 'lucide-react'
+import BrandName from '../ui/BrandName'
 
 export default function SystemPreview() {
   const [activeScreen, setActiveScreen] = useState(1) // 0: Students, 1: Dashboard (Center), 2: Fees
@@ -37,10 +38,20 @@ export default function SystemPreview() {
       <div className="w-[30%] bg-[#05140D] text-white p-2.5 flex flex-col justify-between border-r border-emerald-950">
         <div className="space-y-3">
           <div className="flex items-center gap-1.5 pb-2 border-b border-white/10">
-            <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white">D</div>
-            <span className="text-[10px] sm:text-xs font-bold tracking-tight text-white font-['Outfit',sans-serif]">
-              Digi<span className="text-[#008744]">Campus</span><span className="text-[#FF7A00]">Pro</span>
-            </span>
+            <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white shrink-0">D</div>
+            <div className="leading-none">
+              <span className="text-[9.5px] sm:text-[11px] font-bold tracking-tight text-white font-['Outfit',sans-serif] block">
+                Digi<span className="text-[#008744]">Campus</span> <span className="text-[#FF7A00]">Pro</span>
+              </span>
+              <a
+                href="https://digicoders.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[6.5px] sm:text-[7.5px] font-semibold text-amber-300/90 hover:text-amber-200 underline decoration-amber-400/40 block cursor-pointer"
+              >
+                by DigiCoders
+              </a>
+            </div>
           </div>
           <div className="space-y-0.5 text-[8.5px] sm:text-[9.5px] font-medium">
             <div className="flex items-center gap-1.5 px-2 py-1 rounded text-slate-400 hover:text-white">
@@ -128,10 +139,20 @@ export default function SystemPreview() {
       <div className="w-[30%] bg-[#05140D] text-white p-2.5 flex flex-col justify-between border-r border-emerald-950">
         <div className="space-y-3">
           <div className="flex items-center gap-1.5 pb-2 border-b border-white/10">
-            <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white">D</div>
-            <span className="text-[10px] sm:text-xs font-bold tracking-tight text-white font-['Outfit',sans-serif]">
-              Digi<span className="text-[#008744]">Campus</span><span className="text-[#FF7A00]">Pro</span>
-            </span>
+            <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white shrink-0">D</div>
+            <div className="leading-none">
+              <span className="text-[9.5px] sm:text-[11px] font-bold tracking-tight text-white font-['Outfit',sans-serif] block">
+                Digi<span className="text-[#008744]">Campus</span> <span className="text-[#FF7A00]">Pro</span>
+              </span>
+              <a
+                href="https://digicoders.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[6.5px] sm:text-[7.5px] font-semibold text-amber-300/90 hover:text-amber-200 underline decoration-amber-400/40 block cursor-pointer"
+              >
+                by DigiCoders
+              </a>
+            </div>
           </div>
 
           <div className="space-y-0.5 text-[8.5px] sm:text-[9.5px] font-medium">
@@ -319,10 +340,20 @@ export default function SystemPreview() {
       <div className="w-[30%] bg-[#05140D] text-white p-2.5 flex flex-col justify-between border-r border-emerald-950">
         <div className="space-y-3">
           <div className="flex items-center gap-1.5 pb-2 border-b border-white/10">
-            <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white">D</div>
-            <span className="text-[10px] sm:text-xs font-bold tracking-tight text-white font-['Outfit',sans-serif]">
-              Digi<span className="text-[#008744]">Campus</span><span className="text-[#FF7A00]">Pro</span>
-            </span>
+            <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white shrink-0">D</div>
+            <div className="leading-none">
+              <span className="text-[9.5px] sm:text-[11px] font-bold tracking-tight text-white font-['Outfit',sans-serif] block">
+                Digi<span className="text-[#008744]">Campus</span> <span className="text-[#FF7A00]">Pro</span>
+              </span>
+              <a
+                href="https://digicoders.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[6.5px] sm:text-[7.5px] font-semibold text-amber-300/90 hover:text-amber-200 underline decoration-amber-400/40 block cursor-pointer"
+              >
+                by DigiCoders
+              </a>
+            </div>
           </div>
           <div className="space-y-0.5 text-[8.5px] sm:text-[9.5px] font-medium">
             <div className="flex items-center gap-1.5 px-2 py-1 rounded text-slate-400 hover:text-white">
@@ -418,8 +449,9 @@ export default function SystemPreview() {
         </div>
 
         {/* Main Heading */}
-        <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#04140D] tracking-tight font-['Outfit',sans-serif] mb-12 sm:mb-16">
-          A Glimpse of DigiCampusPro
+        <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#04140D] tracking-tight font-['Outfit',sans-serif] mb-12 sm:mb-16 flex items-center justify-center flex-wrap gap-2.5">
+          <span>A Glimpse of</span>
+          <BrandName variant="light" size="lg" />
         </h2>
 
         {/* 3D Showcase Carousel Area with Left & Right Circular Nav Buttons */}

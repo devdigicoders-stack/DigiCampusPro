@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { ChevronUp, Plus } from 'lucide-react'
+import BrandName from '../ui/BrandName'
 
 export default function FaqSection() {
   const [openItems, setOpenItems] = useState({
@@ -20,8 +21,12 @@ export default function FaqSection() {
   const leftFaqs = [
     {
       id: 'left_0',
-      question: 'Is DigyCampusPro suitable for polytechnics and colleges?',
-      answer: 'Yes, DigyCampusPro is designed for all types of educational institutes including polytechnics, colleges, and universities.'
+      question: 'Is DigiCampus Pro by DigiCoders suitable for polytechnics and colleges?',
+      answer: (
+        <>
+          Yes, <BrandName variant="light" size="sm" className="mx-1 align-middle" /> is designed for all types of educational institutes including polytechnics, colleges, and universities.
+        </>
+      )
     },
     {
       id: 'left_1',
@@ -44,7 +49,11 @@ export default function FaqSection() {
     {
       id: 'right_2',
       question: 'Can it be customized as per our needs?',
-      answer: 'Yes, DigyCampusPro offers extensive modular customization for grading schemas, examination rules, fee installments, and department permissions.'
+      answer: (
+        <>
+          Yes, <BrandName variant="light" size="sm" className="mx-1 align-middle" /> offers extensive modular customization for grading schemas, examination rules, fee installments, and department permissions.
+        </>
+      )
     }
   ]
 
@@ -87,9 +96,9 @@ export default function FaqSection() {
                   </button>
 
                   {isOpen && (
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-50 animate-in fade-in duration-200">
+                    <div className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-50 animate-in fade-in duration-200">
                       {faq.answer}
-                    </p>
+                    </div>
                   )}
                 </div>
               )
@@ -123,9 +132,9 @@ export default function FaqSection() {
                   </button>
 
                   {isOpen && (
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-emerald-50 animate-in fade-in duration-200">
+                    <div className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-emerald-50 animate-in fade-in duration-200">
                       {faq.answer}
-                    </p>
+                    </div>
                   )}
                 </div>
               )

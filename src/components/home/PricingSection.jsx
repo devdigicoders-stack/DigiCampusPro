@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Check, Headphones, ArrowRight, Sparkles, Sliders, ShieldCheck } from 'lucide-react'
 import { scrollToSection } from '../../utils/smoothScroll'
+import BrandName from '../ui/BrandName'
 
 export default function PricingSection() {
   return (
@@ -18,7 +19,7 @@ export default function PricingSection() {
 
         {/* Subtitle */}
         <p className="text-sm sm:text-base text-slate-500 mb-12 sm:mb-16 font-normal">
-          Choose the plan that fits your institute's needs.
+          Choose the <BrandName variant="light" size="sm" className="mx-1 align-middle" /> plan that fits your institute's needs.
         </p>
 
         {/* 4 Columns Grid: 3 Pricing Plans + 1 Contact Box */}

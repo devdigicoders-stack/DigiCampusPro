@@ -22,6 +22,7 @@ import {
   Sparkles
 } from 'lucide-react'
 import { useApp } from '../../context/AppContext'
+import BrandName from '../ui/BrandName'
 
 export default function HeroSection() {
   const [showVideoModal, setShowVideoModal] = useState(false)
@@ -38,7 +39,7 @@ export default function HeroSection() {
   }, [showVideoModal])
 
   return (
-    <section id="home" className="relative min-h-[calc(100vh-5rem)] lg:h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden bg-[#020C07] scroll-mt-20">
+    <section id="home" className="relative min-h-[calc(100vh-8rem)] flex items-center justify-center overflow-x-hidden bg-[#020C07] scroll-mt-20">
       {/* Background Image with optimized scaling to fit screen viewport */}
       <div
         className="absolute inset-0 bg-cover bg-bottom lg:bg-center bg-no-repeat pointer-events-none"
@@ -53,18 +54,19 @@ export default function HeroSection() {
       <div className="absolute top-10 left-10 w-96 h-96 bg-emerald-600/15 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-10 right-20 w-80 h-80 bg-orange-500/10 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 lg:py-4 w-full z-10 flex flex-col justify-center h-full">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-10 w-full z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
           {/* Left Column: Headline, Description, CTAs, Stats */}
-          <div className="lg:col-span-6 space-y-4 text-left">
+          <div className="lg:col-span-6 space-y-3.5 text-left">
             {/* Pill Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold text-emerald-200 bg-emerald-950/70 border border-emerald-400/30 backdrop-blur-md shadow-sm">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FF7A00] animate-pulse" />
-              All-in-One ERP for Modern Educational Institutes
+            <div className="inline-flex items-center flex-wrap gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-emerald-100 bg-emerald-950/80 border border-emerald-400/35 backdrop-blur-md shadow-sm">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#FF7A00] animate-pulse shrink-0" />
+              <BrandName variant="dark" size="sm" />
+              <span className="hidden sm:inline text-emerald-300/80 font-medium">• All-in-One Campus ERP</span>
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-3xl sm:text-4xl lg:text-[44px] xl:text-[50px] font-bold text-white tracking-tight leading-[1.16] font-['Outfit',sans-serif]">
+            <h1 className="text-3xl sm:text-4xl lg:text-[42px] xl:text-[48px] font-bold text-white tracking-tight leading-[1.15] font-['Outfit',sans-serif]">
               Digitize Today <br />
               Build a <span className="text-[#FF7A00]">Better</span> <br />
               <span className="text-[#FF7A00]">Tomorrow</span>
@@ -72,7 +74,7 @@ export default function HeroSection() {
 
             {/* Subparagraph */}
             <p className="text-xs sm:text-sm lg:text-[15px] text-slate-200/90 leading-relaxed max-w-lg font-normal">
-              DigiCampusPro is a powerful, all-in-one ERP solution designed for Polytechnics, Colleges & Academic Institutes to simplify management, enhance learning and empower growth.
+              <BrandName variant="dark" size="sm" className="mr-1 align-middle" /> is a powerful, all-in-one ERP solution designed for Polytechnics, Colleges & Academic Institutes to simplify management, enhance learning and empower growth.
             </p>
 
             {/* Action Buttons */}
@@ -121,7 +123,15 @@ export default function HeroSection() {
                   <div>
                     <div className="text-[12px] font-bold text-white flex items-center gap-1.5 flex-wrap">
                       <span>Live Demo College:</span>
-                      <span className="text-[#FFA000]">DigiCampus Pro Demo</span>
+                      <span className="text-[#FFA000]">DigiCampus Pro</span>
+                      <a
+                        href="https://digicoders.in/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-1.5 py-0.5 rounded bg-orange-500/20 border border-orange-400/40 text-[10px] text-amber-300 font-bold hover:bg-orange-500/35 hover:border-orange-300 transition-all cursor-pointer"
+                      >
+                        by DigiCoders
+                      </a>
                     </div>
                     <div className="text-[11px] text-slate-300 font-mono mt-0.5">
                       User: <strong className="text-emerald-300">demoadmin</strong> &nbsp;|&nbsp; Pass: <strong className="text-emerald-300">Demo@12345</strong>
@@ -141,7 +151,7 @@ export default function HeroSection() {
             </div>
 
             {/* Stats Row */}
-            <div className="grid grid-cols-3 gap-4 sm:gap-6 pt-4 sm:pt-5 border-t border-emerald-900/40 max-w-md">
+            <div className="grid grid-cols-3 gap-4 sm:gap-6 pt-3.5 sm:pt-4 border-t border-emerald-900/40 max-w-md">
               <div>
                 <p className="text-xl sm:text-2xl font-bold text-[#FF7A00] font-['Outfit',sans-serif]">
                   500+
@@ -170,9 +180,9 @@ export default function HeroSection() {
           </div>
 
           {/* Right Column: High-fidelity MacBook Laptop Mockup + Handwritten Callout */}
-          <div className="lg:col-span-6 relative mt-4 lg:mt-0 flex justify-center">
-            {/* Handwritten script & arrow callout */}
-            <div className="hidden sm:flex flex-col items-start absolute -top-6 -right-1 lg:-right-3 xl:-right-4 z-20 pointer-events-none select-none">
+          <div className="lg:col-span-6 relative mt-8 sm:mt-10 lg:mt-6 flex justify-center">
+            {/* Handwritten script & arrow callout positioned over dark gradient clear of building sign */}
+            <div className="hidden sm:flex flex-col items-start absolute -top-11 left-6 lg:left-10 z-20 pointer-events-none select-none">
               <span className="text-sm lg:text-base text-white font-['Caveat',cursive] leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)] -rotate-3">
                 Smarter Education <br />
                 Stronger Future
@@ -205,12 +215,22 @@ export default function HeroSection() {
                     <div className="space-y-2.5">
                       {/* Sidebar Logo Header */}
                       <div className="flex items-center gap-1 pb-1.5 border-b border-white/10">
-                        <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white">
+                        <div className="w-4 h-4 rounded bg-gradient-to-br from-[#008744] to-emerald-600 flex items-center justify-center text-[9px] font-black text-white shrink-0">
                           D
                         </div>
-                        <span className="text-[10px] font-bold tracking-tight text-white font-['Outfit',sans-serif]">
-                          Digi<span className="text-[#008744]">Campus</span><span className="text-[#FF7A00]">Pro</span>
-                        </span>
+                        <div className="leading-none">
+                          <span className="text-[9.5px] font-bold tracking-tight text-white font-['Outfit',sans-serif] block">
+                            Digi<span className="text-[#008744]">Campus</span> <span className="text-[#FF7A00]">Pro</span>
+                          </span>
+                          <a
+                            href="https://digicoders.in/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-[6.5px] font-semibold text-amber-300/90 hover:text-amber-200 underline decoration-amber-400/40 block cursor-pointer"
+                          >
+                            by DigiCoders
+                          </a>
+                        </div>
                       </div>
 
                       {/* Nav Tabs inside Sidebar */}
@@ -430,8 +450,9 @@ export default function HeroSection() {
             <div className="flex items-center justify-between px-4 py-3 sm:px-5 sm:py-3.5 border-b border-emerald-900/50 bg-[#020C07] shrink-0">
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#FF7A00] animate-pulse" />
-                <h3 className="text-xs sm:text-sm font-bold text-white font-['Outfit',sans-serif]">
-                  DigiCampusPro - Live Platform Walkthrough Demo
+                <h3 className="text-xs sm:text-sm font-bold text-white font-['Outfit',sans-serif] flex items-center gap-2 flex-wrap">
+                  <BrandName variant="dark" size="sm" />
+                  <span className="text-slate-400 font-medium">- Live Platform Walkthrough Demo</span>
                 </h3>
               </div>
               <button

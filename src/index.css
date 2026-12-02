@@ -78,6 +78,24 @@
   animation: pulseGlow 3s ease-in-out infinite;
 }
 
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-scroll {
+  animation: marqueeScroll 32s linear infinite;
+  will-change: transform;
+}
+
+.marquee-container:hover .animate-marquee-scroll {
+  animation-play-state: paused;
+}
+
 /* Scrollbar utilities */
 .hide-scrollbar::-webkit-scrollbar {
   display: none;

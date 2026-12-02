@@ -1,3 +1,5 @@
+import BrandName from '../ui/BrandName'
+
 export default function WhyChooseUs() {
   const cards = [
     {
@@ -149,8 +151,16 @@ export default function WhyChooseUs() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-14">
           {/* Top Pill Badge */}
-          <div className="inline-flex items-center gap-1.5 px-5 py-1.5 rounded-full text-xs font-semibold tracking-wider text-slate-950 bg-gradient-to-r from-amber-400 via-orange-500 to-orange-600 shadow-sm mb-4">
-            WHY CHOOSE DIGICAMPUSPRO
+          <div className="inline-flex items-center gap-2 px-5 py-1.5 rounded-full text-xs font-semibold tracking-wider text-slate-950 bg-gradient-to-r from-amber-400 via-orange-500 to-orange-600 shadow-sm mb-4">
+            <span>WHY CHOOSE DIGICAMPUS PRO</span>
+            <a
+              href="https://digicoders.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2 py-0.5 rounded-full bg-[#04140D] text-[#FFA000] text-[10px] font-extrabold tracking-wide hover:bg-black hover:scale-105 transition-all cursor-pointer"
+            >
+              BY DIGICODERS
+            </a>
           </div>
 
           {/* Main Heading */}
@@ -160,7 +170,7 @@ export default function WhyChooseUs() {
 
           {/* Subtitle */}
           <p className="text-sm sm:text-base text-slate-300/90 leading-relaxed font-normal">
-            We don't just provide software — we deliver a smarter way to manage education.
+            We don't just provide software — with <BrandName variant="dark" size="sm" className="mx-1 align-middle" />, we deliver a smarter way to manage education.
           </p>
         </div>
 

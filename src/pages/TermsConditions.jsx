@@ -11,20 +11,21 @@ import {
   Clock,
   HelpCircle
 } from 'lucide-react'
+import BrandName from '../components/ui/BrandName'
 
 export default function TermsConditions() {
   const termsSections = [
     {
       id: 'agreement',
       title: '1. Agreement & Acceptance of Terms',
-      content: `By signing an institutional order form, accessing, or utilizing the DigiCampusPro platform ("Service", "ERP"), the academic institution, college, university, or educational trust ("Institution", "Client") and its authorized end-users agree to be bound by these Terms & Conditions.
+      content: `By signing an institutional order form, accessing, or utilizing the DigiCampus Pro by DigiCoders platform ("Service", "ERP"), the academic institution, college, university, or educational trust ("Institution", "Client") and its authorized end-users agree to be bound by these Terms & Conditions.
 
 The platform is provided and maintained by Digicoders Technologies Private Limited ("Company", "We", "Us"). If an individual agrees to these terms on behalf of an Institution, they warrant having the full legal authority to bind the Institution to these provisions.`
     },
     {
       id: 'licensing',
       title: '2. Institutional License Grant & User Roles',
-      content: `Subject to compliance with the agreed subscription agreement, Digicoders Technologies grants the Institution a non-exclusive, non-transferable, revocable cloud subscription license to access and utilize DigiCampusPro:
+      content: `Subject to compliance with the agreed subscription agreement, Digicoders Technologies grants the Institution a non-exclusive, non-transferable, revocable cloud subscription license to access and utilize DigiCampus Pro by DigiCoders:
 
 • Super Admin & College Admin: Granted full administrative privileges to manage departments, staff roles, fee heads, academic calendars, and campus settings.
 • Faculty & Staff Portals: Authorized for timetable management, student grading, attendance marking, and departmental reporting.
@@ -42,7 +43,7 @@ The Institution agrees not to reverse engineer, decompile, sub-license, resell, 
     {
       id: 'sla',
       title: '4. Service Level Agreement (SLA) & 99.9% Uptime',
-      content: `We recognize that educational institutions depend on DigiCampusPro for mission-critical operations such as admissions and fee collection.
+      content: `We recognize that educational institutions depend on DigiCampus Pro by DigiCoders for mission-critical operations such as admissions and fee collection.
 
 • 99.9% Cloud Availability: Digicoders Technologies guarantees a 99.9% application uptime commitment across each billing calendar month, excluding scheduled maintenance.
 • Maintenance Windows: Scheduled server maintenance and feature rollouts are executed during off-peak campus hours (typically between 12:00 AM and 4:00 AM IST) with 48 hours prior notification.
@@ -62,7 +63,7 @@ The Institution agrees not to reverse engineer, decompile, sub-license, resell, 
     {
       id: 'backups',
       title: '6. Backups, Security & Business Continuity',
-      content: `DigiCampusPro employs automated daily incremental backups and weekly full snapshot backups stored across secure geo-redundant cloud repositories.
+      content: `DigiCampus Pro by DigiCoders employs automated daily incremental backups and weekly full snapshot backups stored across secure geo-redundant cloud repositories.
 
 In the unforeseen event of hardware disruption, our disaster recovery procedures ensure restoration to the most recent backup point within an industry-leading Recovery Time Objective (RTO) of less than 4 hours.`
     },
@@ -72,12 +73,12 @@ In the unforeseen event of hardware disruption, our disaster recovery procedures
       content: `Either party may terminate the agreement for material breach if such breach remains uncured for 30 days following formal written notice.
 
 Zero-Lock-in Data Portability:
-Upon subscription conclusion or non-renewal, DigiCampusPro ensures the Institution is never locked out of its historical records. We will provide a complete, verified data export (SQL database backup and comprehensive CSV/Excel ledgers) within 15 business days at no additional migration penalty.`
+Upon subscription conclusion or non-renewal, DigiCampus Pro by DigiCoders ensures the Institution is never locked out of its historical records. We will provide a complete, verified data export (SQL database backup and comprehensive CSV/Excel ledgers) within 15 business days at no additional migration penalty.`
     },
     {
       id: 'ip',
       title: '8. Intellectual Property & Confidentiality',
-      content: `• Platform IP: The DigiCampusPro name, logo, source code, UI/UX designs, algorithms, database schemas, and documentation remain the exclusive intellectual property of Digicoders Technologies.
+      content: `• Platform IP: The DigiCampus Pro by DigiCoders name, logo, source code, UI/UX designs, algorithms, database schemas, and documentation remain the exclusive intellectual property of Digicoders Technologies.
 • Institutional Records: All student data, transcripts, financial receipts, employee files, and academic curricula uploaded to the platform remain the exclusive, absolute property of the Institution.`
     },
     {
@@ -125,8 +126,9 @@ Any legal dispute, controversy, or claim arising out of or relating to this agre
             <span>INSTITUTIONAL SERVICE AGREEMENT & SLA</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight font-['Outfit',sans-serif] mb-4">
-            DigiCampusPro <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFA000] via-[#FFB347] to-[#FF7A00]">Terms & Conditions</span>
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight font-['Outfit',sans-serif] mb-4 flex items-center justify-center flex-wrap gap-3">
+            <BrandName variant="dark" size="lg" />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFA000] via-[#FFB347] to-[#FF7A00]">Terms & Conditions</span>
           </h1>
 
           <p className="text-emerald-100/80 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed font-normal">
@@ -156,7 +158,7 @@ Any legal dispute, controversy, or claim arising out of or relating to this agre
           <div className="p-4 sm:p-5 rounded-2xl bg-orange-50/80 border border-orange-200/80 flex items-start gap-3.5 text-xs sm:text-sm text-orange-950 leading-relaxed font-normal">
             <FileCheck2 className="w-5 h-5 text-[#FF7A00] shrink-0 mt-0.5" />
             <div>
-              <strong className="font-semibold text-orange-950">Summary for Institutional Leaders:</strong> DigiCampusPro provides cloud ERP access under clear service level agreements. Colleges retain complete data sovereignty, receive guaranteed 99.9% uptime, and benefit from a full data export policy upon subscription completion.
+              <strong className="font-semibold text-orange-950">Summary for Institutional Leaders:</strong> <BrandName variant="light" size="sm" className="mx-1 align-middle" /> provides cloud ERP access under clear service level agreements. Colleges retain complete data sovereignty, receive guaranteed 99.9% uptime, and benefit from a full data export policy upon subscription completion.
             </div>
           </div>
 

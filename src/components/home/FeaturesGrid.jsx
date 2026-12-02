@@ -1,3 +1,5 @@
+import BrandName from '../ui/BrandName'
+
 export default function FeaturesGrid() {
   const features = [
     {
@@ -171,7 +173,7 @@ export default function FeaturesGrid() {
 
         {/* Subtitle */}
         <p className="text-sm sm:text-base text-slate-300/90 max-w-2xl mx-auto mb-12 sm:mb-16 leading-relaxed font-normal">
-          From admission to alumni, DigiCampusPro covers every aspect of campus management.
+          From admission to alumni, <BrandName variant="dark" size="sm" className="mx-1 align-middle" /> covers every aspect of campus management.
         </p>
 
         {/* 12 Features Card Grid: 6 Columns x 2 Rows on Desktop */}

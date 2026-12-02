@@ -15,6 +15,7 @@ import {
   UserCheck
 } from 'lucide-react'
 import { useApp } from '../../context/AppContext'
+import BrandName from '../ui/BrandName'
 
 export default function DemoCredentialsModal() {
   const { isDemoModalOpen, closeDemoModal } = useApp()
@@ -24,7 +25,7 @@ export default function DemoCredentialsModal() {
   if (!isDemoModalOpen) return null
 
   const demoData = {
-    collegeName: 'DigiCampus Pro Demo Institute',
+    collegeName: 'DigiCampus Pro by DigiCoders Demo Institute',
     collegeCode: 'DEMO2026',
     adminUrl: 'https://admin.digicampuspro.com',
     username: 'demoadmin',
@@ -42,7 +43,7 @@ export default function DemoCredentialsModal() {
   }
 
   const handleCopyAll = () => {
-    const allText = `DigiCampusPro Live College Demo Credentials:
+    const allText = `DigiCampus Pro by DigiCoders — Live College Demo Credentials:
 URL: ${demoData.adminUrl}
 College Code: ${demoData.collegeCode}
 Username: ${demoData.username}
@@ -97,7 +98,7 @@ College Name: ${demoData.collegeName}`
         {/* Modal Body */}
         <div className="p-6 sm:p-7 space-y-4">
           <p className="text-xs sm:text-sm text-emerald-100/80 leading-relaxed font-normal">
-            Explore the complete DigiCampusPro College Admin ERP with our active demo institute. Pre-configured with faculty, courses, and student records.
+            Explore the complete <BrandName variant="dark" size="sm" /> College Admin ERP with our active demo institute. Pre-configured with faculty, courses, and student records.
           </p>
 
           {/* Institute Banner Card */}

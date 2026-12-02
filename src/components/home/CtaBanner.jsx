@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, ExternalLink } from 'lucide-react'
 import { scrollToSection } from '../../utils/smoothScroll'
 import { useApp } from '../../context/AppContext'
+import BrandName from '../ui/BrandName'
 
 export default function CtaBanner() {
   const { openDemoModal } = useApp()
@@ -28,7 +29,7 @@ export default function CtaBanner() {
                 Ready to Transform Your Campus?
               </h2>
               <p className="text-xs sm:text-sm lg:text-base text-emerald-100/80 leading-relaxed mb-6 font-normal">
-                Join hundreds of institutes already using DigiCampusPro. Take the first step towards a smarter, digital future.
+                Join hundreds of institutes already using <BrandName variant="dark" size="sm" className="mx-1 align-middle" />. Take the first step towards a smarter, digital future.
               </p>
 
               {/* Action Buttons */}
