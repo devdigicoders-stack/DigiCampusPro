@@ -33,9 +33,12 @@ export default function ContactSection() {
     setErrorMessage('')
 
     try {
-      const baseUrl = (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'))
-        ? 'http://localhost:5003/api'
-        : (import.meta.env.VITE_API_URL || 'https://collegeerp.thedigicoders.com/api')
+      const isLocalHost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+      const envUrl = import.meta.env.VITE_API_URL
+      const isEnvLocal = !envUrl || envUrl.includes('localhost') || envUrl.includes('127.0.0.1')
+      const baseUrl = isLocalHost
+        ? (envUrl || 'http://localhost:5003/api')
+        : (!isEnvLocal ? envUrl : 'https://collegeerp.thedigicoders.com/api')
 
       const response = await fetch(`${baseUrl}/enquiries`, {
         method: 'POST',
